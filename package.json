@@ -14,8 +14,8 @@
   "dependencies": {
     "@xiping/svg-to-react": "^1.0.108",
     "clsx": "^2.1.1",
-    "motion": "^15.0.3",
-    "posthog-js": "^1.467.17",
+    "motion": "^15.0.4",
+    "posthog-js": "^1.468.0",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
